@@ -1,0 +1,145 @@
+{
+  "styleGuide": {
+    "name": "Pixel Learning UI",
+    "description": "Estilo visual retrô inspirado em interfaces pixeladas e educacionais, com toque lúdico e tech-minimalista.",
+    "colors": {
+      "background": {
+        "primary": "#FAF7F0",
+        "secondary": "#E6E2D3",
+        "surface": "#FFFFFF"
+      },
+      "text": {
+        "primary": "#000000",
+        "secondary": "#3A3A3A",
+        "accent": "#2B2B2B"
+      },
+      "accent": {
+        "primary": "#FFD84D",
+        "secondary": "#FFC857",
+        "highlight": "#FFECA1"
+      },
+      "borders": {
+        "default": "#000000",
+        "light": "#C0C0C0"
+      },
+      "feedback": {
+        "success": "#3FD07A",
+        "warning": "#F6A609",
+        "error": "#E63946",
+        "info": "#0096C7"
+      }
+    },
+    "typography": {
+      "fontFamily": {
+        "primary": "'IBM Plex Mono', monospace",
+        "secondary": "'Press Start 2P', cursive"
+      },
+      "fontSizes": {
+        "xs": "10px",
+        "sm": "12px",
+        "base": "14px",
+        "lg": "16px",
+        "xl": "18px",
+        "2xl": "22px"
+      },
+      "lineHeight": {
+        "tight": "1.1",
+        "normal": "1.4",
+        "relaxed": "1.6"
+      },
+      "fontWeight": {
+        "regular": 400,
+        "medium": 500,
+        "bold": 700
+      }
+    },
+    "layout": {
+      "grid": {
+        "gutter": "12px",
+        "columnGap": "16px",
+        "rowGap": "16px"
+      },
+      "spacing": {
+        "xs": "4px",
+        "sm": "8px",
+        "md": "16px",
+        "lg": "24px",
+        "xl": "32px"
+      },
+      "radius": {
+        "none": "0px",
+        "sm": "2px",
+        "md": "4px",
+        "lg": "6px"
+      },
+      "borderWidth": {
+        "thin": "1px",
+        "medium": "2px",
+        "thick": "3px"
+      }
+    },
+    "effects": {
+      "shadow": {
+        "small": "2px 2px 0px #000000",
+        "medium": "3px 3px 0px #000000",
+        "large": "4px 4px 0px #000000"
+      },
+      "transition": {
+        "default": "all 0.15s ease-in-out",
+        "hover": "transform 0.2s ease-in-out"
+      }
+    },
+    "components": {
+      "button": {
+        "base": {
+          "border": "2px solid #000000",
+          "borderRadius": "2px",
+          "backgroundColor": "#FFD84D",
+          "color": "#000000",
+          "fontWeight": 700,
+          "padding": "8px 14px",
+          "hover": {
+            "backgroundColor": "#FFECA1",
+            "transform": "translateY(-1px)"
+          },
+          "active": {
+            "backgroundColor": "#FFC857",
+            "transform": "translateY(1px)"
+          }
+        }
+      },
+      "card": {
+        "base": {
+          "border": "2px solid #000000",
+          "backgroundColor": "#FFFFFF",
+          "boxShadow": "3px 3px 0px #000000",
+          "padding": "16px"
+        }
+      },
+      "input": {
+        "base": {
+          "border": "2px solid #000000",
+          "backgroundColor": "#FAF7F0",
+          "fontFamily": "'IBM Plex Mono', monospace",
+          "padding": "6px 10px",
+          "focus": {
+            "outline": "none",
+            "backgroundColor": "#FFFBEA",
+            "borderColor": "#FFD84D"
+          }
+        }
+      },
+      "navbar": {
+        "backgroundColor": "#E6E2D3",
+        "borderBottom": "2px solid #000000",
+        "linkColor": "#000000",
+        "linkHoverColor": "#FFD84D"
+      }
+    },
+    "icons": {
+      "style": "outlined",
+      "strokeWidth": 2,
+      "cornerStyle": "sharp"
+    }
+  }
+}
